@@ -31,3 +31,7 @@ The strength score, entropy, and cracking-time estimates are indicative and shou
 ## Project Status
 
 Personal learning project – under development.
+## Preview
+
+![Sentinel Preview](<img width="1339" height="1042" alt="Capture d’écran_23-12-2026_202952_meriembouhala035-cmyk github io" src="https://github.com/user-attachments/assets/8cd2fb0e-f03c-4a3d-9a49-47f5a38a1fdf" />
+)
